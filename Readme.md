@@ -1,0 +1,1 @@
+Project Title: Smart  Waste Management System Using AI and 
